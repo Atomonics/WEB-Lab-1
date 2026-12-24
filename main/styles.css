@@ -1,0 +1,554 @@
+@charset "UTF-8";
+/* ЛР1. Стили сайта о Дружковке. Сичкар С. А., ИВТ-6. */
+.base-button, .button, button {
+  display: inline-block;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid #204e45;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  color: #24342f;
+  background: #f5f3ed;
+  font: 17px/1.65 Arial, sans-serif;
+}
+body .site-header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  justify-content: space-between;
+  padding: 25px max(5%, (100% - 1120px) / 2);
+  background: #204e45;
+  color: white;
+}
+body .site-header .brand {
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+body .site-header .brand span {
+  display: block;
+  font-size: 12px;
+  font-weight: normal;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+body .site-header .edition {
+  font-size: 13px;
+  opacity: 0.8;
+}
+body > nav {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+body > nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 10px 4%;
+  margin: 0;
+  gap: 8px 18px;
+}
+body > nav ul li {
+  margin: 0;
+}
+body > nav ul li a {
+  display: inline-block;
+  padding: 6px 0;
+  font-size: 14px;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+body > nav ul li a[aria-current] {
+  color: #204e45;
+  border-color: #204e45;
+  font-weight: bold;
+}
+body main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 36px 28px 70px;
+}
+body main .page-heading {
+  margin-bottom: 32px;
+}
+body main .page-heading .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-size: 11px;
+  color: #61736c;
+}
+body main .page-heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 6vw, 58px);
+  font-weight: normal;
+  line-height: 1.15;
+  margin: 14px 0;
+}
+body main .page-heading .lead {
+  color: #586760;
+  max-width: 750px;
+}
+body main section {
+  position: static;
+  margin: 0 0 45px;
+}
+body main section h2 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  line-height: 1.25;
+  font-weight: normal;
+}
+body main section h3 {
+  font-size: 19px;
+  line-height: 1.4;
+}
+body main section p {
+  max-width: 85ch;
+}
+body main .hero {
+  position: relative;
+  background: #18392f;
+  overflow: hidden;
+  border-radius: 8px;
+}
+body main .hero > img {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  display: block;
+  opacity: 0.5;
+}
+body main .hero .hero-caption {
+  position: absolute;
+  bottom: 34px;
+  left: 36px;
+  right: 30px;
+  color: white;
+}
+body main .hero .hero-caption h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  margin: 10px 0;
+}
+body main .hero .hero-caption span {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+body main .gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+body main .gallery figure {
+  margin: 0;
+  background: white;
+  border: 1px solid #deded5;
+  border-radius: 6px;
+  overflow: hidden;
+}
+body main .gallery figure img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+body main .gallery figure figcaption {
+  padding: 15px;
+  font-size: 15px;
+}
+body main .gallery figure figcaption small {
+  display: block;
+  font-size: 11px;
+  margin-top: 7px;
+}
+body main .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+body main .cards article {
+  background: white;
+  padding: 1.5rem;
+  border: 1px solid #deded5;
+  border-radius: 8px;
+}
+body main .cards article time {
+  font-size: 12px;
+  color: #64746b;
+}
+body main .cards article p {
+  font-size: 15px;
+}
+body main .cards article:first-child {
+  border-top: 3px solid #204e45;
+}
+body main .cards article:nth-of-type(2) {
+  border-top: 3px solid #a87e40;
+}
+body main .cards article:last-child {
+  border-top: 3px solid #829f90;
+}
+body main .facts {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  padding: 20px 0;
+  gap: 25px 70px;
+}
+body main .facts dt {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #5a6e63;
+}
+body main .facts dd {
+  font-size: 22px;
+  margin: 5px 0;
+}
+body main .table-wrap {
+  overflow-x: auto;
+}
+body main .table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+body main .table-wrap table caption {
+  text-align: left;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+body main .table-wrap table th, body main .table-wrap table td {
+  padding: 14px;
+  border: 1px solid #d4dbd4;
+  text-align: left;
+}
+body main .table-wrap table thead {
+  background: #204e45;
+  color: white;
+}
+body main .table-wrap table tbody tr:nth-child(even) {
+  background: #e9eee7;
+}
+body main .table-wrap table tfoot {
+  font-size: 12px;
+}
+body main .profile {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 35px;
+}
+body main .profile .portrait {
+  background: white;
+  padding: 1.5rem;
+  border: 1px solid #deded5;
+  border-radius: 8px;
+  text-align: center;
+  font: 64px Georgia, serif;
+  color: #204e45;
+  padding: 45px 20px;
+  align-self: start;
+}
+body main .profile .portrait span {
+  display: block;
+  font: 13px/1.5 Arial, sans-serif;
+  margin-top: 25px;
+}
+body main meter {
+  display: block;
+  width: min(600px, 100%);
+  height: 28px;
+  accent-color: #204e45;
+  margin-bottom: 20px;
+}
+body main .museum {
+  display: flow-root;
+}
+body main .museum .float-photo {
+  float: left;
+  max-width: 45%;
+  object-fit: cover;
+  margin: 0 25px 10px 0;
+  border-radius: 6px;
+}
+body main .form-section {
+  max-width: 760px;
+}
+body main .form-section form {
+  background: white;
+  padding: 1.5rem;
+  border: 1px solid #deded5;
+  border-radius: 8px;
+}
+body main .form-section form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+body main .form-section form legend {
+  font-weight: bold;
+  padding-bottom: 20px;
+}
+body main .form-section form label {
+  display: block;
+  margin: 14px 0 6px;
+}
+body main .form-section form input, body main .form-section form textarea, body main .form-section form select {
+  font: inherit;
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #889b90;
+  background: #fff;
+  border-radius: 4px;
+  color: #24342f;
+}
+body main .form-section form input:required, body main .form-section form textarea:required, body main .form-section form select:required {
+  border-left: 4px solid #204e45;
+}
+body main .form-section form input:focus, body main .form-section form textarea:focus, body main .form-section form select:focus {
+  outline: 3px solid #b8d7c9;
+}
+body main .form-section form input:user-invalid, body main .form-section form textarea:user-invalid, body main .form-section form select:user-invalid {
+  border-color: #a82e2e;
+}
+body main .form-section form input:valid:not(:placeholder-shown), body main .form-section form textarea:valid:not(:placeholder-shown), body main .form-section form select:valid:not(:placeholder-shown) {
+  border-bottom-color: #204e45;
+}
+body main .form-section form textarea {
+  resize: vertical;
+}
+body main .form-section form .form-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+body main .form-section form output {
+  display: block;
+  margin-top: 20px;
+  color: #204e45;
+}
+body main .form-section form output:empty {
+  display: none;
+}
+body main .form-section form label + input {
+  margin-bottom: 8px;
+}
+body > footer {
+  background: #e5eae1;
+  padding: 30px max(5%, (100% - 1064px) / 2);
+  font-size: 13px;
+}
+body > footer address {
+  font-style: normal;
+}
+
+a {
+  color: #204e45;
+  text-underline-offset: 3px;
+}
+a:visited {
+  color: #635337;
+}
+a:hover {
+  color: #a1512a;
+}
+a:active {
+  color: #7a2f16;
+}
+a:focus-visible {
+  outline: 3px solid #b08238;
+  outline-offset: 4px;
+}
+
+.button, button {
+  background: #204e45;
+  color: white;
+}
+.button:hover, button:hover {
+  background: #316b5d;
+  color: white;
+}
+.button:disabled, button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button:visited {
+  color: white;
+}
+
+button.secondary {
+  background: white;
+  color: #204e45;
+}
+
+.hero .button {
+  background: #f2dfa4;
+  border-color: #f2dfa4;
+  color: #24342f;
+}
+
+details {
+  padding: 15px 0;
+  border-top: 1px solid #c8d0c7;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+aside {
+  border-left: 3px solid #204e45;
+  padding-left: 22px;
+}
+
+iframe {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+mark {
+  background: #f3e4b8;
+}
+
+dd {
+  margin-bottom: 15px;
+}
+
+code, kbd {
+  background: #e4e9df;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+:lang(uk) {
+  font-style: italic;
+}
+
+.eyebrow::before {
+  content: "●";
+  margin-right: 8px;
+  color: #a47d37;
+}
+
+.to-top {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  background: #204e45;
+  color: white;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.to-top:visited {
+  color: white;
+}
+
+.skip {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  z-index: 20;
+  padding: 10px;
+  background: white;
+}
+
+.skip:focus {
+  top: 10px;
+}
+
+#content:target {
+  scroll-margin-top: 110px;
+}
+
+@media (max-width: 760px) {
+  body .site-header {
+    padding: 20px;
+  }
+  body .site-header .edition {
+    display: none;
+  }
+  body > nav {
+    position: static;
+  }
+  body > nav ul {
+    gap: 4px 15px;
+  }
+  body main {
+    padding: 25px 18px 45px;
+  }
+  body main .gallery, body main .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  body main .profile {
+    grid-template-columns: 1fr;
+  }
+  body main .hero > img {
+    height: 430px;
+  }
+  body main .hero .hero-caption {
+    left: 22px;
+    bottom: 24px;
+  }
+  body main .museum .float-photo {
+    float: none;
+    max-width: 100%;
+    width: 100%;
+    height: 230px;
+    margin: 0 0 20px;
+  }
+}
+@media (max-width: 480px) {
+  body main .gallery, body main .cards {
+    grid-template-columns: 1fr;
+  }
+  body main .facts {
+    gap: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Персонажи над заголовком главной страницы */
+.characters-banner{display:block;width:100%;height:260px;border:0;border-radius:8px;margin:0 0 32px}
+@media(max-width:760px){.characters-banner{height:210px}}
+@media(max-width:500px){.characters-banner{height:150px}}
+
+.portrait img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+
+.profile label.portrait{cursor:pointer;overflow:hidden;text-align:center}#portrait-content{font-size:16px;display:grid;place-items:center;width:100%;height:100%;margin:0}#avatar[hidden]{display:none}

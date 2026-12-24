@@ -1,0 +1,11 @@
+{
+  "name": "druzhkivka-city-history",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sass extra/styles.scss main/styles.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "1.108.1"
+  }
+}

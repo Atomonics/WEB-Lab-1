@@ -1,0 +1,17 @@
+/* Верхняя композиция. Только HTML и CSS. */
+body{margin:0;overflow:hidden;background:#78cbdc}
+.scene{height:260px;width:100%;max-width:none;margin:0;border-radius:0}
+.people{display:flex;gap:12px;width:800px;left:50%;bottom:10px;transform:translateX(-50%) scale(.92);transform-origin:bottom center}
+.people figure{flex:0 0 190px;width:190px}
+.person{transform:none;margin:auto}
+.cartman{margin:auto}
+figcaption{display:none}
+.snow{height:100px;bottom:-55px}
+.mountain{bottom:10px;height:440px}
+@media(max-width:760px){.scene{height:210px}.people{transform:translateX(-50%) scale(.72)}}
+@media(max-width:500px){.scene{height:150px}.people{transform:translateX(-50%) scale(.43)}}
+@media(max-width:350px){.people{transform:translateX(-50%) scale(.36)}}
+
+.mountain{width:55%;height:260px;bottom:0}.one{left:-8%}.two{left:24%}.three{right:-8%}
+@media(max-width:760px){.mountain{height:210px}}
+@media(max-width:500px){.mountain{height:150px}}
